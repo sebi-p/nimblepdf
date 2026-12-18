@@ -1,0 +1,1 @@
+import{n as e,s as t,t as n}from"./pdf.worker-87xMB9zs.js";import{n as r,t as i}from"./files-D1z_x2uD.js";const a=async([a],{password:o})=>{let s=a.bytes;if(n(s)){let n=await e(t().url(`qpdf.wasm`),s,[`--password=${o}`,`--decrypt`]);if(!n.output)throw Error(`Wrong password, or the file is damaged.`);s=n.output}return[{name:r(a.name,`unlocked`),bytes:s,type:i}]};export{a as run};

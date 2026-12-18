@@ -1,0 +1,1 @@
+import{x as e}from"./index-BSWYFQf5.js";var t=e();function n(e){return(0,t.jsx)(`p`,{className:`text-sm text-slate-600`,children:`NimblePDF opened this document with its password, so it is already unlocked here. This downloads a copy with no password and no restrictions on printing, copying or changes.`})}export{n as default};

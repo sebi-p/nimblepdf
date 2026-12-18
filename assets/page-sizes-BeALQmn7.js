@@ -1,0 +1,1 @@
+const e={A3:{width:841.89,height:1190.55},A4:{width:595.28,height:841.89},A5:{width:419.53,height:595.28},Letter:{width:612,height:792},Legal:{width:612,height:1008}};Object.keys(e);const t=72/25.4;export{e as n,t};

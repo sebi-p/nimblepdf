@@ -1,0 +1,1 @@
+async function e(e){try{return await e.getAnnotations()}catch{return null}}async function t(e){try{return await e.getTextContent()}catch{return null}}export{t as n,e as t};

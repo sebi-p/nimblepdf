@@ -1,0 +1,1 @@
+const e=`application/pdf`;function t(e,t,n){let r=e.lastIndexOf(`.`);return`${r>0?e.slice(0,r):e}-${t}.${n??(r>0?e.slice(r+1):`pdf`)}`}export{t as n,e as t};

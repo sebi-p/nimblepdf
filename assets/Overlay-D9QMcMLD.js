@@ -1,0 +1,1 @@
+import{t as e}from"./ItemsOverlay-DsDKwP50.js";import{x as t}from"./index-BSWYFQf5.js";var n=t();function r(t){return(0,n.jsx)(e,{...t,newText:t.options})}export{r as default};

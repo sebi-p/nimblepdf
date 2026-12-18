@@ -1,0 +1,5 @@
+import{n as e,t}from"./naming-D2-14eBh.js";import{r as n}from"./page-ranges-D3aOBoJt.js";import{t as r}from"./pdfjs-headless-DT_GavH_.js";const i=new TextEncoder,a=async([a],o,s)=>{let c=await r(a.bytes);try{let r=n(o.pages,c.numPages),l=[];for(let[e,t]of r.entries()){let n=await(await c.getPage(t+1)).getTextContent(),i=``;for(let e of n.items)`str`in e&&(i+=e.str+(e.hasEOL?`
+`:``));l.push(i.replace(/[ \t]+\n/g,`
+`).trimEnd()+`
+`),s.progress((e+1)/r.length)}if(o.perPage)return r.map((t,n)=>({name:e(o.namePattern,{name:a.name,page:t+1,n:n+1},`txt`),bytes:i.encode(l[n]),type:`text/plain;charset=utf-8`}));let u=r.map((e,t)=>`--- Page ${e+1} ---\n${l[t]}`).join(`
+`);return[{name:`${t(a.name)}.txt`,bytes:i.encode(u),type:`text/plain;charset=utf-8`}]}finally{await c.loadingTask.destroy()}};export{a as run};

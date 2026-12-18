@@ -1,0 +1,1 @@
+const e=async([e])=>[e];export{e as run};

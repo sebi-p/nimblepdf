@@ -1,0 +1,1 @@
+import{x as e}from"./index-BSWYFQf5.js";var t=e();function n(e){return(0,t.jsx)(`p`,{className:`text-sm text-slate-600`,children:`Text, drawings and pictures on every page become shades of grey, keeping how light or dark each colour is.`})}export{n as default};
